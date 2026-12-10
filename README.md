@@ -51,7 +51,7 @@ Os projetos de extensão ligam a universidade à comunidade. Nosso grupo trabalh
 
 Os sites ficam publicados em:
 
-🔗 **[g01.extencom.gru.br](g01.extencom.gru.br)**
+🔗 **[g01.extencom.gru.br](https://g01.extencom.gru.br/)**
 
 <!-- Se usar GitHub Pages: Settings → Pages → Branch: main / root -->
 
