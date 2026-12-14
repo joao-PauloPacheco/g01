@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://g01.extencom.gru.br/sitemap.xml
